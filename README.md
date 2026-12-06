@@ -146,15 +146,6 @@ where I develop computational solutions for Earth Science challenges. You can si
   </span>
 </p>
 
-<p align="center">
-  <span>
-    <picture>
-      <source media="()" srcset="https://duolingo-stats-card.vercel.app/api?username=aradfarahani">
-      <img src="https://duolingo-stats-card.vercel.app/api?username=aradfarahani" width="400">
-    </picture>
-  </span>
-</p>
-
 ---
 
 ![Profile views](https://komarev.com/ghpvc/?username=aradfarahani)
